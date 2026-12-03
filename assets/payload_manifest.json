@@ -1,0 +1,69 @@
+{
+  "version": "2.1.0",
+  "components": [
+    {
+      "id": "d3d12-all",
+      "file": "payload/d3d12-all.zip",
+      "dest": "d3d12-all.zip",
+      "size": 57691463,
+      "sha256": "50915b50934f18120b329ec5e491f39f3f508ace578fde5d0561b90addbdd5e8",
+      "urls": [],
+      "root": "d3d12"
+    },
+    {
+      "id": "nvidia-sdk",
+      "file": "payload/nvidia-sdk.zip",
+      "dest": "nvidia-sdk.zip",
+      "size": 36375926,
+      "sha256": "9fd9c8403a736f419f2bb49c554d1203ebe37bb338027d8f8d6f01ac83e122de",
+      "urls": [],
+      "root": "nvidia-sdk"
+    },
+    {
+      "id": "fidelityfx",
+      "file": "payload/fidelityfx.zip",
+      "dest": "fidelityfx.zip",
+      "size": 20930367,
+      "sha256": "1a464db20072ceea4f2e2edcab4438c869f967d29ffb2c9483d63b65440c4f34",
+      "urls": [],
+      "root": "fidelityfx"
+    },
+    {
+      "id": "xess-runtime",
+      "file": "payload/xess_runtime.zip",
+      "dest": "xess_runtime.zip",
+      "size": 13450570,
+      "sha256": "afc35ba70d7c6882d5aa0306c7ced0bbbb2a8c25718d16b5575cbfd2a9b510d2",
+      "urls": [],
+      "root": "RTXMFG-XeSS",
+      "files_sha256": {
+        "libxess_fg.dll": "ec5e0c65e075570c6ede72618bb666d0be0c2e10b2ea9762c0fe8cb8e375ab27",
+        "libxell.dll": "d2030dcd694fda8f2ec7e044b13e6db8f0b56d4ba9113a5efad334e3f3ded8c7"
+      },
+      "fallback_sdk": {
+        "name": "XeSS_SDK_3.0.2.zip",
+        "size": 76839749,
+        "sha256": "88b8a373f30e33f3558a77a93e634f11b8132fc3047ea1a8edeead32b8471990",
+        "urls": [
+          "https://gh-proxy.com/https://github.com/intel/xess/releases/download/v3.0.2/XeSS_SDK_3.0.2.zip",
+          "https://gh-proxy.org/https://github.com/intel/xess/releases/download/v3.0.2/XeSS_SDK_3.0.2.zip",
+          "https://ghfast.top/https://github.com/intel/xess/releases/download/v3.0.2/XeSS_SDK_3.0.2.zip",
+          "https://github.com/intel/xess/releases/download/v3.0.2/XeSS_SDK_3.0.2.zip"
+        ]
+      }
+    },
+    {
+      "id": "mfg-unlocker",
+      "file": "payload/mfg_unlocker.zip",
+      "dest": "mfg_unlocker.zip",
+      "size": 5334929,
+      "sha256": "e002d624e3e7ba5cedab7211043c096fe8f555c30ff43500235a0686c7893f22",
+      "urls": [],
+      "root": "mfg-unlocker",
+      "files_sha256": {
+        "MFGUnlocker.dll": "a9b1c01727fa72763bef8f604e44ec165ce1c98272de00719572b766a11cf28f"
+      }
+    }
+  ],
+  "_help": "单机版只认本地文件：把对应 zip 放进 payload 目录即可；如需联网补包，在 urls 里填直链。"
+}
