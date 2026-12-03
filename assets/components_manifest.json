@@ -1,0 +1,20 @@
+{
+  "version": "6.6.6",
+  "groups": [
+    {
+      "name": "runtime",
+      "required": true,
+      "files": [
+        {
+          "path": "bin/victory.exe"
+        },
+        {
+          "path": "bin/D3D12/D3D12Core.dll"
+        },
+        {
+          "path": "bin/D3D12/d3d12SDKLayers.dll"
+        }
+      ]
+    }
+  ]
+}
